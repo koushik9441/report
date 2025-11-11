@@ -1,0 +1,5 @@
+{
+  "name": "AI Compliance Officer",
+  "description": "An agentic AI compliance officer that utilizes generative AI to interpret regulatory documents, monitor changes, ensure adherence, and automate the generation of required reports, streamlining compliance and reducing manual effort.",
+  "requestFramePermissions": []
+}
